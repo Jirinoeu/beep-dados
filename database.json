@@ -11,6 +11,12 @@
       "email": "moises1@gmail.com",
       "password": "Freego123@",
       "createdAt": "2026-11-30T13:14:29.389Z"
+    },
+    {
+      "id": "1796045151636",
+      "email": "bruna@gmail.com",
+      "password": "300993",
+      "createdAt": "2026-11-30T13:25:51.636Z"
     }
   ],
   "products": [
