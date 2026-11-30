@@ -118,6 +118,15 @@
       "expiryDate": "2027-06-28",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:29:21.781Z"
+    },
+    {
+      "id": "1796050419782",
+      "barcode": "855958006563",
+      "name": "Churu unique creamy treat",
+      "quantity": 1,
+      "expiryDate": "2027-06-30",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:53:39.782Z"
     }
   ],
   "catalog": [
@@ -198,6 +207,12 @@
       "name": "Magnus biscoito mix sabor frango e vegetais 500 g",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:29:21.785Z"
+    },
+    {
+      "barcode": "855958006563",
+      "name": "Churu unique creamy treat",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:53:39.783Z"
     }
   ]
 }
