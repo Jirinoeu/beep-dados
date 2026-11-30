@@ -37,6 +37,15 @@
       "expiryDate": "2027-06-26",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-11-30T13:17:38.271Z"
+    },
+    {
+      "id": "1796045285158",
+      "barcode": "7898926436385",
+      "name": "Canta mais mistura para papagaio com frutas",
+      "quantity": 1,
+      "expiryDate": "2026-11-29",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T13:28:05.158Z"
     }
   ],
   "catalog": [
@@ -51,6 +60,12 @@
       "name": "Funny bunny delícias da horta 1.8kg",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-11-30T13:17:38.271Z"
+    },
+    {
+      "barcode": "7898926436385",
+      "name": "Canta mais mistura para papagaio com frutas",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T13:28:05.160Z"
     }
   ]
 }
