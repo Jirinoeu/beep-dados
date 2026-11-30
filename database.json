@@ -109,6 +109,15 @@
       "expiryDate": "2027-06-25",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:18:11.001Z"
+    },
+    {
+      "id": "1796048961781",
+      "barcode": "898565300006",
+      "name": "Magnus biscoito mix sabor frango e vegetais 500 g",
+      "quantity": 5,
+      "expiryDate": "2027-06-28",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:29:21.781Z"
     }
   ],
   "catalog": [
@@ -183,6 +192,12 @@
       "name": "Bilisko select bifinho sabor maçã e cenoura 800 g",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:18:11.001Z"
+    },
+    {
+      "barcode": "898565300006",
+      "name": "Magnus biscoito mix sabor frango e vegetais 500 g",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:29:21.785Z"
     }
   ]
 }
