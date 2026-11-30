@@ -24,5 +24,12 @@
       "createdAt": "2026-11-30T12:44:40.076Z"
     }
   ],
-  "catalog": []
+  "catalog": [
+    {
+      "barcode": "7898932101147",
+      "name": "Reino das aves Gold mix papagaio",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-11-30T13:14:44.199Z"
+    }
+  ]
 }
