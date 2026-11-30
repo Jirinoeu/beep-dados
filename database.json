@@ -82,6 +82,15 @@
       "expiryDate": "2027-06-05",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:05:22.067Z"
+    },
+    {
+      "id": "1796047706671",
+      "barcode": "7896447102789",
+      "name": "Bilisko select bifinho sabor maçã com cenoura 65 g",
+      "quantity": 6,
+      "expiryDate": "2027-06-25",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:08:26.671Z"
     }
   ],
   "catalog": [
@@ -138,6 +147,12 @@
       "name": "Bilisko select bifinho sabor frango com quinoa 65 g",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:05:22.068Z"
+    },
+    {
+      "barcode": "7896447102789",
+      "name": "Bilisko select bifinho sabor maçã com cenoura 65 g",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:08:26.671Z"
     }
   ]
 }
