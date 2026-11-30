@@ -46,6 +46,15 @@
       "expiryDate": "2026-12-17",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T13:29:35.091Z"
+    },
+    {
+      "id": "1796045640690",
+      "barcode": "7182932101147",
+      "name": "Reino das aves Gold mix calopsita 500g",
+      "quantity": 3,
+      "expiryDate": "2027-06-18",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-11-30T13:34:00.690Z"
     }
   ],
   "catalog": [
@@ -72,6 +81,12 @@
       "name": "Girassol miúdo",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T13:29:35.091Z"
+    },
+    {
+      "barcode": "7182932101147",
+      "name": "Reino das aves Gold mix calopsita 500g",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-11-30T13:34:00.690Z"
     }
   ]
 }
