@@ -154,6 +154,15 @@
       "expiryDate": "2027-06-09",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T15:05:06.394Z"
+    },
+    {
+      "id": "1796051211208",
+      "barcode": "6927749871828",
+      "name": "Wanpy   pure mackerel fillet 25 g",
+      "quantity": 3,
+      "expiryDate": "2027-06-09",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T15:06:51.208Z"
     }
   ],
   "catalog": [
@@ -258,6 +267,12 @@
       "name": "Wanpy pure chicken fillet 25 g",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T15:05:06.397Z"
+    },
+    {
+      "barcode": "6927749871828",
+      "name": "Wanpy   pure mackerel fillet 25 g",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T15:06:51.208Z"
     }
   ]
 }
