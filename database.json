@@ -31,6 +31,15 @@
       "expiryDate": "2027-06-17",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-11-30T13:16:08.352Z"
+    },
+    {
+      "id": "1796044658271",
+      "barcode": "7896803074941",
+      "name": "Funny bunny delícias da horta 1.8kg",
+      "quantity": 3,
+      "expiryDate": "2027-06-26",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-11-30T13:17:38.271Z"
     }
   ],
   "catalog": [
@@ -39,6 +48,12 @@
       "name": "Reino das aves Gold mix papagaio",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-11-30T13:14:44.199Z"
+    },
+    {
+      "barcode": "7896803074941",
+      "name": "Funny bunny delícias da horta 1.8kg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-11-30T13:17:38.271Z"
     }
   ]
 }
