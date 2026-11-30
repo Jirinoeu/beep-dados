@@ -172,6 +172,15 @@
       "expiryDate": "2027-06-19",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T15:24:16.730Z"
+    },
+    {
+      "id": "1796070585385",
+      "barcode": "7898685110939",
+      "name": "Pettreats petiscos saudáveis facinho de mel",
+      "quantity": 2,
+      "expiryDate": "2027-06-11",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-11-30T20:29:45.385Z"
     }
   ],
   "catalog": [
@@ -288,6 +297,12 @@
       "name": "Pet delícia papinha gato 100% natural 110 g",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T15:24:16.732Z"
+    },
+    {
+      "barcode": "7898685110939",
+      "name": "Pettreats petiscos saudáveis facinho de mel",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-11-30T20:29:45.385Z"
     }
   ]
 }
