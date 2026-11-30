@@ -127,6 +127,15 @@
       "expiryDate": "2027-06-30",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:53:39.782Z"
+    },
+    {
+      "id": "1796050617898",
+      "barcode": "855958006556",
+      "name": "Churu tuna recipe",
+      "quantity": 1,
+      "expiryDate": "2027-06-26",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:56:57.898Z"
     }
   ],
   "catalog": [
@@ -213,6 +222,12 @@
       "name": "Churu unique creamy treat",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-11-30T14:53:39.783Z"
+    },
+    {
+      "barcode": "855958006556",
+      "name": "Churu tuna recipe",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-11-30T14:56:57.898Z"
     }
   ]
 }
