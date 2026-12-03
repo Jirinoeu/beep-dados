@@ -196,6 +196,15 @@
       "expiryDate": "2027-01-31",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T12:59:36.333Z"
+    },
+    {
+      "id": "1796302971595",
+      "barcode": "7896006200482",
+      "name": "Ketojet anti inflamatório 5mg",
+      "quantity": 1,
+      "expiryDate": "2027-02-28",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:02:51.595Z"
     }
   ],
   "catalog": [
@@ -324,6 +333,12 @@
       "name": "Canex composto",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T12:59:36.334Z"
+    },
+    {
+      "barcode": "7896006200482",
+      "name": "Ketojet anti inflamatório 5mg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:02:51.596Z"
     }
   ]
 }
