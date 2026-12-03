@@ -304,6 +304,15 @@
       "expiryDate": "2027-05-28",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:42:18.346Z"
+    },
+    {
+      "id": "1796305445917",
+      "barcode": "7898242031820",
+      "name": "Special Dog ultralife light/castrados frango 1Kg",
+      "quantity": 2,
+      "expiryDate": "2027-05-25",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:44:05.917Z"
     }
   ],
   "catalog": [
@@ -498,6 +507,12 @@
       "name": "Special Dog ultralife RP sênior 7+ frango 1Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:40:46.062Z"
+    },
+    {
+      "barcode": "7898242031820",
+      "name": "Special Dog ultralife light/castrados frango 1Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:44:05.920Z"
     }
   ]
 }
