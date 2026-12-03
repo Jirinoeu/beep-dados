@@ -232,6 +232,15 @@
       "expiryDate": "2027-01-31",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:06:41.643Z"
+    },
+    {
+      "id": "1796303432642",
+      "barcode": "7897348207726",
+      "name": "Premier Gatos AI castrados frango 7 a 11 500 g",
+      "quantity": 1,
+      "expiryDate": "2027-06-04",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:10:32.643Z"
     }
   ],
   "catalog": [
@@ -384,6 +393,12 @@
       "name": "Mectimax invermectina 3mg",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:06:41.643Z"
+    },
+    {
+      "barcode": "7897348207726",
+      "name": "Premier Gatos AI castrados frango 7 a 11 500 g",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:10:32.647Z"
     }
   ]
 }
