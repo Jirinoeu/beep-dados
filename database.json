@@ -421,6 +421,15 @@
       "expiryDate": "2027-03-26",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:29:04.587Z"
+    },
+    {
+      "id": "1796323358712",
+      "barcode": "7898242035477",
+      "name": "Special cat ultralife adulto frango 10,1kg",
+      "quantity": 1,
+      "expiryDate": "2027-06-01",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T18:42:38.712Z"
     }
   ],
   "catalog": [
@@ -693,6 +702,12 @@
       "name": "Golden Seleção natural porte pequeno AD frango com abóbora e alecrim 3,0 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:29:04.590Z"
+    },
+    {
+      "barcode": "7898242035477",
+      "name": "Special cat ultralife adulto frango 10,1kg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T18:42:38.714Z"
     }
   ]
 }
