@@ -358,6 +358,15 @@
       "expiryDate": "2027-03-24",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:54:36.788Z"
+    },
+    {
+      "id": "1796306240837",
+      "barcode": "7897348206323",
+      "name": "Golden Formula porte pequeno AD peru e arroz 1,0 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-02-11",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:57:20.837Z"
     }
   ],
   "catalog": [
@@ -588,6 +597,12 @@
       "name": "Golden Formula porte pequeno Filhotes frango e arroz 3,0 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:54:36.800Z"
+    },
+    {
+      "barcode": "7897348206323",
+      "name": "Golden Formula porte pequeno AD peru e arroz 1,0 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:57:20.839Z"
     }
   ]
 }
