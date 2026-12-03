@@ -259,6 +259,15 @@
       "expiryDate": "2027-03-12",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:16:40.622Z"
+    },
+    {
+      "id": "1796304299354",
+      "barcode": "7898242035576",
+      "name": "Special cat gatos castrados 10+ salmão 1Kg",
+      "quantity": 1,
+      "expiryDate": "2027-05-12",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:24:59.356Z"
     }
   ],
   "catalog": [
@@ -429,6 +438,12 @@
       "name": "Special cat ultralife adultos salmão 1Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:16:40.625Z"
+    },
+    {
+      "barcode": "7898242035576",
+      "name": "Special cat gatos castrados 10+ salmão 1Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:24:59.360Z"
     }
   ]
 }
