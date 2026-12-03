@@ -430,6 +430,15 @@
       "expiryDate": "2027-06-01",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T18:42:38.712Z"
+    },
+    {
+      "id": "1796323465586",
+      "barcode": "7898242035514",
+      "name": "Special cat ultralife castrado salmão 10,1kg",
+      "quantity": 1,
+      "expiryDate": "2027-06-15",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T18:44:25.586Z"
     }
   ],
   "catalog": [
@@ -708,6 +717,12 @@
       "name": "Special cat ultralife adulto frango 10,1kg",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T18:42:38.714Z"
+    },
+    {
+      "barcode": "7898242035514",
+      "name": "Special cat ultralife castrado salmão 10,1kg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T18:44:25.586Z"
     }
   ]
 }
