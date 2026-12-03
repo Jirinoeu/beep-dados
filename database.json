@@ -286,6 +286,15 @@
       "expiryDate": "2027-06-12",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:36:26.880Z"
+    },
+    {
+      "id": "1796305246061",
+      "barcode": "7898242031868",
+      "name": "Special Dog ultralife RP sênior 7+ frango 1Kg",
+      "quantity": 1,
+      "expiryDate": "2027-05-28",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:40:46.061Z"
     }
   ],
   "catalog": [
@@ -474,6 +483,12 @@
       "name": "Special Dog ultralife RP Júnior frango 3Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:36:26.888Z"
+    },
+    {
+      "barcode": "7898242031868",
+      "name": "Special Dog ultralife RP sênior 7+ frango 1Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:40:46.062Z"
     }
   ]
 }
