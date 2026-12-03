@@ -376,6 +376,15 @@
       "expiryDate": "2027-04-24",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:01:03.336Z"
+    },
+    {
+      "id": "1796306909925",
+      "barcode": "052742084800",
+      "name": "Hill's Sciene Diet pequenos e miniatura AD Small & Mini 1 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-05-01",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:08:29.925Z"
     }
   ],
   "catalog": [
@@ -618,6 +627,12 @@
       "name": "Bionatural Pr1me super Premium natural RG AD frango, Bluberry, coco e aveia 2,5 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:01:03.336Z"
+    },
+    {
+      "barcode": "052742084800",
+      "name": "Hill's Sciene Diet pequenos e miniatura AD Small & Mini 1 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:08:29.929Z"
     }
   ]
 }
