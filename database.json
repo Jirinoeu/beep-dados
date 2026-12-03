@@ -385,6 +385,15 @@
       "expiryDate": "2027-05-01",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:08:29.925Z"
+    },
+    {
+      "id": "1796307171382",
+      "barcode": "7897348207917",
+      "name": "Premier Nattu AD porte pequeno frango, Mandioquinha, Espinafre, Cúrcuma & Blackberry 2,Kg",
+      "quantity": 1,
+      "expiryDate": "2027-03-27",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:12:51.382Z"
     }
   ],
   "catalog": [
@@ -633,6 +642,12 @@
       "name": "Hill's Sciene Diet pequenos e miniatura AD Small & Mini 1 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:08:29.929Z"
+    },
+    {
+      "barcode": "7897348207917",
+      "name": "Premier Nattu AD porte pequeno frango, Mandioquinha, Espinafre, Cúrcuma & Blackberry 2,Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:12:51.386Z"
     }
   ]
 }
