@@ -340,6 +340,15 @@
       "expiryDate": "2027-06-22",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:48:37.048Z"
+    },
+    {
+      "id": "1796305878752",
+      "barcode": "7897348203834",
+      "name": "Golden light porte pequeno AD - light frango e arroz 3,0 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-04-28",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:51:18.752Z"
     }
   ],
   "catalog": [
@@ -558,6 +567,12 @@
       "name": "Special Dog ultralife RP Júnior frango 1Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:48:37.049Z"
+    },
+    {
+      "barcode": "7897348203834",
+      "name": "Golden light porte pequeno AD - light frango e arroz 3,0 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:51:18.753Z"
     }
   ]
 }
