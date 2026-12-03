@@ -448,6 +448,15 @@
       "expiryDate": "2027-02-11",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T21:13:18.241Z"
+    },
+    {
+      "id": "1796332579256",
+      "barcode": "7898242030045",
+      "name": "Bionatural prime cão Junior RP 15kg",
+      "quantity": 1,
+      "expiryDate": "2027-03-09",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T21:16:19.256Z"
     }
   ],
   "catalog": [
@@ -738,6 +747,12 @@
       "name": "Bionatural prime cão castrado RP 10,1kg",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T21:13:18.242Z"
+    },
+    {
+      "barcode": "7898242030045",
+      "name": "Bionatural prime cão Junior RP 15kg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T21:16:19.256Z"
     }
   ]
 }
