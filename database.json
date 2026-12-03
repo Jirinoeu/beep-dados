@@ -322,6 +322,15 @@
       "expiryDate": "2027-06-06",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:45:23.638Z"
+    },
+    {
+      "id": "1796305612949",
+      "barcode": "3851839034240",
+      "name": "Special Dog RP AD frango 1KG",
+      "quantity": 2,
+      "expiryDate": "2027-06-28",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:46:52.949Z"
     }
   ],
   "catalog": [
@@ -528,6 +537,12 @@
       "name": "Special Dog ultralife RP AD Cordeiro 1Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:45:23.638Z"
+    },
+    {
+      "barcode": "3851839034240",
+      "name": "Special Dog RP AD frango 1KG",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:46:52.949Z"
     }
   ]
 }
