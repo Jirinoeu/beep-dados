@@ -412,6 +412,15 @@
       "expiryDate": "2027-01-14",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:23:26.809Z"
+    },
+    {
+      "id": "1796308144587",
+      "barcode": "7897348207054",
+      "name": "Golden Seleção natural porte pequeno AD frango com abóbora e alecrim 3,0 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-03-26",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:29:04.587Z"
     }
   ],
   "catalog": [
@@ -678,6 +687,12 @@
       "name": "Premier AI castrados porte pequeno AD frango e salmão 2,5 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:23:26.809Z"
+    },
+    {
+      "barcode": "7897348207054",
+      "name": "Golden Seleção natural porte pequeno AD frango com abóbora e alecrim 3,0 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:29:04.590Z"
     }
   ]
 }
