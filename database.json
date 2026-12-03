@@ -268,6 +268,15 @@
       "expiryDate": "2027-05-12",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:24:59.356Z"
+    },
+    {
+      "id": "1796304640314",
+      "barcode": "7897348203438",
+      "name": "Golden gatos AD salmão 3,0 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-06-18",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:30:40.314Z"
     }
   ],
   "catalog": [
@@ -444,6 +453,12 @@
       "name": "Special cat gatos castrados 10+ salmão 1Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:24:59.360Z"
+    },
+    {
+      "barcode": "7897348203438",
+      "name": "Golden gatos AD salmão 3,0 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:30:40.318Z"
     }
   ]
 }
