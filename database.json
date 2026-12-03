@@ -205,6 +205,15 @@
       "expiryDate": "2027-02-28",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:02:51.595Z"
+    },
+    {
+      "id": "1796303005091",
+      "barcode": "7191022680011",
+      "name": "Ketojet anti inflamatório 20mg",
+      "quantity": 1,
+      "expiryDate": "2027-04-30",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:03:25.091Z"
     }
   ],
   "catalog": [
@@ -339,6 +348,12 @@
       "name": "Ketojet anti inflamatório 5mg",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:02:51.596Z"
+    },
+    {
+      "barcode": "7191022680011",
+      "name": "Ketojet anti inflamatório 20mg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:03:25.091Z"
     }
   ]
 }
