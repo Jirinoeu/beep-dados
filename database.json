@@ -349,6 +349,15 @@
       "expiryDate": "2027-04-28",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:51:18.752Z"
+    },
+    {
+      "id": "1796306076786",
+      "barcode": "7897348203742",
+      "name": "Golden Formula porte pequeno Filhotes frango e arroz 3,0 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-03-24",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:54:36.788Z"
     }
   ],
   "catalog": [
@@ -573,6 +582,12 @@
       "name": "Golden light porte pequeno AD - light frango e arroz 3,0 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:51:18.753Z"
+    },
+    {
+      "barcode": "7897348203742",
+      "name": "Golden Formula porte pequeno Filhotes frango e arroz 3,0 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:54:36.800Z"
     }
   ]
 }
