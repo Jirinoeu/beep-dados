@@ -403,6 +403,15 @@
       "expiryDate": "2027-02-09",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:16:28.121Z"
+    },
+    {
+      "id": "1796307806809",
+      "barcode": "7897348204688",
+      "name": "Premier AI castrados porte pequeno AD frango e salmão 2,5 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-01-14",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:23:26.809Z"
     }
   ],
   "catalog": [
@@ -663,6 +672,12 @@
       "name": "Premier Nattu filhotes frango, Mandioca, Beterraba, linhaça & cranberry 2,5 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:16:28.121Z"
+    },
+    {
+      "barcode": "7897348204688",
+      "name": "Premier AI castrados porte pequeno AD frango e salmão 2,5 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:23:26.809Z"
     }
   ]
 }
