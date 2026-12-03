@@ -394,6 +394,15 @@
       "expiryDate": "2027-03-27",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:12:51.382Z"
+    },
+    {
+      "id": "1796307388121",
+      "barcode": "7897348200031",
+      "name": "Premier Nattu filhotes frango, Mandioca, Beterraba, linhaça & cranberry 2,5 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-02-09",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:16:28.121Z"
     }
   ],
   "catalog": [
@@ -648,6 +657,12 @@
       "name": "Premier Nattu AD porte pequeno frango, Mandioquinha, Espinafre, Cúrcuma & Blackberry 2,Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T14:12:51.386Z"
+    },
+    {
+      "barcode": "7897348200031",
+      "name": "Premier Nattu filhotes frango, Mandioca, Beterraba, linhaça & cranberry 2,5 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:16:28.121Z"
     }
   ]
 }
