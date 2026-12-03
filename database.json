@@ -277,6 +277,15 @@
       "expiryDate": "2027-06-18",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:30:40.314Z"
+    },
+    {
+      "id": "1796304986880",
+      "barcode": "7898242031790",
+      "name": "Special Dog ultralife RP Júnior frango 3Kg",
+      "quantity": 1,
+      "expiryDate": "2027-06-12",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:36:26.880Z"
     }
   ],
   "catalog": [
@@ -459,6 +468,12 @@
       "name": "Golden gatos AD salmão 3,0 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:30:40.318Z"
+    },
+    {
+      "barcode": "7898242031790",
+      "name": "Special Dog ultralife RP Júnior frango 3Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:36:26.888Z"
     }
   ]
 }
