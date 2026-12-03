@@ -439,6 +439,15 @@
       "expiryDate": "2027-06-15",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T18:44:25.586Z"
+    },
+    {
+      "id": "1796332398241",
+      "barcode": "7898242030328",
+      "name": "Bionatural prime cão castrado RP 10,1kg",
+      "quantity": 1,
+      "expiryDate": "2027-02-11",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T21:13:18.241Z"
     }
   ],
   "catalog": [
@@ -723,6 +732,12 @@
       "name": "Special cat ultralife castrado salmão 10,1kg",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T18:44:25.586Z"
+    },
+    {
+      "barcode": "7898242030328",
+      "name": "Bionatural prime cão castrado RP 10,1kg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T21:13:18.242Z"
     }
   ]
 }
