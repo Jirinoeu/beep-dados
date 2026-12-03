@@ -223,6 +223,15 @@
       "expiryDate": "2027-03-31",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:05:12.494Z"
+    },
+    {
+      "id": "1796303201643",
+      "barcode": "7896006248347",
+      "name": "Mectimax invermectina 3mg",
+      "quantity": 1,
+      "expiryDate": "2027-01-31",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:06:41.643Z"
     }
   ],
   "catalog": [
@@ -369,6 +378,12 @@
       "name": "Dermotrat aerosol 110ml",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:05:12.494Z"
+    },
+    {
+      "barcode": "7896006248347",
+      "name": "Mectimax invermectina 3mg",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:06:41.643Z"
     }
   ]
 }
