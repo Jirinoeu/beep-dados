@@ -250,6 +250,15 @@
       "expiryDate": "2027-04-06",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:12:26.170Z"
+    },
+    {
+      "id": "1796303800622",
+      "barcode": "7898242035415",
+      "name": "Special cat ultralife adultos salmão 1Kg",
+      "quantity": 1,
+      "expiryDate": "2027-03-12",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:16:40.622Z"
     }
   ],
   "catalog": [
@@ -414,6 +423,12 @@
       "name": "Premier Gatos AI castrados frango 12+ 500 g",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:12:26.171Z"
+    },
+    {
+      "barcode": "7898242035415",
+      "name": "Special cat ultralife adultos salmão 1Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:16:40.625Z"
     }
   ]
 }
