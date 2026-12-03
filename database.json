@@ -214,6 +214,15 @@
       "expiryDate": "2027-04-30",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:03:25.091Z"
+    },
+    {
+      "id": "1796303112494",
+      "barcode": "7898019864316",
+      "name": "Dermotrat aerosol 110ml",
+      "quantity": 1,
+      "expiryDate": "2027-03-31",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:05:12.494Z"
     }
   ],
   "catalog": [
@@ -354,6 +363,12 @@
       "name": "Ketojet anti inflamatório 20mg",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-03T13:03:25.091Z"
+    },
+    {
+      "barcode": "7898019864316",
+      "name": "Dermotrat aerosol 110ml",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-03T13:05:12.494Z"
     }
   ]
 }
