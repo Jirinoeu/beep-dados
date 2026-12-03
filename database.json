@@ -367,6 +367,15 @@
       "expiryDate": "2027-02-11",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:57:20.837Z"
+    },
+    {
+      "id": "1796306463336",
+      "barcode": "7898242030519",
+      "name": "Bionatural Pr1me super Premium natural RG AD frango, Bluberry, coco e aveia 2,5 Kg",
+      "quantity": 1,
+      "expiryDate": "2027-04-24",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:01:03.336Z"
     }
   ],
   "catalog": [
@@ -603,6 +612,12 @@
       "name": "Golden Formula porte pequeno AD peru e arroz 1,0 Kg",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:57:20.839Z"
+    },
+    {
+      "barcode": "7898242030519",
+      "name": "Bionatural Pr1me super Premium natural RG AD frango, Bluberry, coco e aveia 2,5 Kg",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T14:01:03.336Z"
     }
   ]
 }
