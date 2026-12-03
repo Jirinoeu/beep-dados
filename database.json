@@ -241,6 +241,15 @@
       "expiryDate": "2027-06-04",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:10:32.643Z"
+    },
+    {
+      "id": "1796303546170",
+      "barcode": "7897348204244",
+      "name": "Premier Gatos AI castrados frango 12+ 500 g",
+      "quantity": 1,
+      "expiryDate": "2027-04-06",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:12:26.170Z"
     }
   ],
   "catalog": [
@@ -399,6 +408,12 @@
       "name": "Premier Gatos AI castrados frango 7 a 11 500 g",
       "createdBy": "bruna@gmail.com",
       "createdAt": "2026-12-03T13:10:32.647Z"
+    },
+    {
+      "barcode": "7897348204244",
+      "name": "Premier Gatos AI castrados frango 12+ 500 g",
+      "createdBy": "bruna@gmail.com",
+      "createdAt": "2026-12-03T13:12:26.171Z"
     }
   ]
 }
