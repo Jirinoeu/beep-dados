@@ -448,6 +448,15 @@
       "expiryDate": "2027-01-31",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-30T18:13:59.381Z"
+    },
+    {
+      "id": "1798654544484",
+      "barcode": "7898049717989",
+      "name": "Revolution 12% 5,1 a 10,0 c/ 1",
+      "quantity": 1,
+      "expiryDate": "2027-02-28",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-30T18:15:44.484Z"
     }
   ],
   "catalog": [
@@ -750,6 +759,12 @@
       "name": "Neo pet 1 0,32",
       "createdBy": "moises@gmail.com",
       "createdAt": "2026-12-30T18:13:59.382Z"
+    },
+    {
+      "barcode": "7898049717989",
+      "name": "Revolution 12% 5,1 a 10,0 c/ 1",
+      "createdBy": "moises@gmail.com",
+      "createdAt": "2026-12-30T18:15:44.484Z"
     }
   ]
 }
